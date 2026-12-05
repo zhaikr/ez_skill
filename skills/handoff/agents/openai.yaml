@@ -1,0 +1,4 @@
+interface:
+  display_name: "Handoff"
+  short_description: "将当前长会话压缩为 100% 自包含的跨会话/跨模型交接文档"
+  default_prompt: "使用 handoff 技能，将当前会话提纯成一份自包含的交接文档（含已确认事实、已排除死路与下一步精确动作）。"

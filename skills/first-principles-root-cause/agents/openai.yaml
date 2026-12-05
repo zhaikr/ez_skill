@@ -1,4 +1,0 @@
-interface:
-  display_name: "First-Principles Root Cause"
-  short_description: "从第一性原理出发穿透表象，定位问题最本质原因"
-  default_prompt: "使用 first-principles-root-cause 技能，从第一性原理出发分析当前问题，剥离表象与假设，找到最本质原因。"

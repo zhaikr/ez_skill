@@ -1,0 +1,4 @@
+interface:
+  display_name: "Repro TDD"
+  short_description: "先构造最小红灯复现/行为测试，再写最小实现并在绿灯下重构"
+  default_prompt: "使用 repro-tdd 技能，通过公共接口先写一个最小失败的行为测试，确认变红后再写最小实现让测试变绿。"

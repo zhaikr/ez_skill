@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Review"
+  short_description: "合并前双轴代码评审：检查不变量、二三阶副作用与单向门风险"
+  default_prompt: "使用 code-review 技能，对当前 Diff 做合并前双轴评审，重点检查核心不变量、二/三阶风险与可逆性。"

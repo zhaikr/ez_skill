@@ -1,0 +1,4 @@
+interface:
+  display_name: "PR Retro"
+  short_description: "分析近期最慢 PR 与返工/回滚共性根因，沉淀为规则、自动化或 Skill"
+  default_prompt: "使用 pr-retro 技能，分析最近 30 天最慢 PR 与 Bug/返工/回滚的共同根因，并沉淀为项目规则、自动化或 Skill。"

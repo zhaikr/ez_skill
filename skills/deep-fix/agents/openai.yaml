@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deep Fix"
+  short_description: "第一性原理找根因并修复，推演二三阶影响与跨领域最优解"
+  default_prompt: "使用 deep-fix 技能，从第一性原理定位根因，对比跨领域方案并推演一/二/三阶影响，落地最优修复。"

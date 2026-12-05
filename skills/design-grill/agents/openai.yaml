@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Grill"
+  short_description: "写代码前从第一性原理逐层拷问需求、不变量、边界与单向门风险"
+  default_prompt: "使用 design-grill 技能，先不要写代码，从第一性原理拷问我这个需求/方案的关键决策树，每次给推荐选项。"

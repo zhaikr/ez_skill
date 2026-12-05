@@ -2,19 +2,36 @@
 
 通用、跨模型、可组合的工程 Agent Skill 集合，参考 [mattpocock/skills](https://github.com/mattpocock/skills) 的开放技能规范设计。
 
-所有 Skill 遵循最小可移植契约（仅使用通用 `SKILL.md` YAML Frontmatter 字段 + 可选 `agents/openai.yaml` 元数据），零框架锁定，开箱兼容 **ChatGPT / Codex、Claude / Claude Code、Gemini / Gemini CLI、DeepSeek、HoneyS、Cursor、Windsurf、OpenCode** 等主流 Agent 与对话模型。
+所有 Skill 采用**精简短命名**与**最小可移植契约**（仅使用通用 `SKILL.md` YAML Frontmatter 字段 + `agents/openai.yaml` 元数据），内置**无终端网页端降级模式**，开箱兼容 **ChatGPT / Codex、Claude / Claude Code、Gemini / Gemini CLI、DeepSeek、HoneyS、Cursor、Windsurf、OpenCode** 等主流 Agent 与对话模型。
 
-## 技能清单
+## 技能清单（11 个）
 
-| Skill 名称 | 核心能力 | 典型触发场景 |
+### 路由与交接
+| Skill | 核心能力 | 典型场景 |
 | :--- | :--- | :--- |
-| [`ask-ez`](./skills/ask-ez/SKILL.md) | **智能路由与工作流导航** | 不确定该用哪个 Skill 或如何串联流程时，给出精准路由、边界区分与上下文切换建议（只推荐，不越权执行） |
-| [`first-principles-root-cause`](./skills/first-principles-root-cause/SKILL.md) | **第一性原理根因分析** | 穿透表象与隐含假设，用可证伪因果链锁定最本质原因 |
-| [`first-principles-deep-fix`](./skills/first-principles-deep-fix/SKILL.md) | **第一性原理深度修复** | 找根因 + 跨领域最优解对比 + 推演一/二/三阶影响（相邻模块、用户行为、复杂度、维护成本）后修复 |
-| [`codebase-archaeology-cognitive-audit`](./skills/codebase-archaeology-cognitive-audit/SKILL.md) | **代码库历史考古与认知成本审计** | 分析 Git 历史与关键 PR，区分有意设计/历史遗留/过期包袱；模拟“明天入职的高阶工程师”评估认知税并给简化方案 |
-| [`pr-bottleneck-and-rework-retro`](./skills/pr-bottleneck-and-rework-retro/SKILL.md) | **PR 瓶颈与返工复盘沉淀** | 分析最近 XX 天最慢 PR 卡顿与 Bug/返工/回滚的共同根因，沉淀为项目规则、自动化检查或 Skill |
-| [`first-principles-issue-audit`](./skills/first-principles-issue-audit/SKILL.md) | **第一性原理项目巡检与去重提单** | 全面审计项目核心不变量，强制检索全部 Open/Closed Issue 去重，确认无同类后提交高质量 Issue |
-| [`recent-issues-deep-fix`](./skills/recent-issues-deep-fix/SKILL.md) | **近期 Issue 批量深度分析与最优修复** | 分析最近 XX 天全部 Issue，第一性原理聚类根因，跨领域方案对比 + 多阶推演后系统性修复 |
+| [`ask-ez`](./skills/ask-ez/SKILL.md) | **智能路由与工作流导航** | 不确定用哪个 Skill 或如何串联流程时，给出精准路由、边界区分与切换建议（只推荐，不越权执行） |
+| [`handoff`](./skills/handoff/SKILL.md) | **跨会话/跨模型无损交接** | 长会话或重型分析结束后，提纯为 100% 自包含的交接文档，无缝切换新会话或不同模型 |
+
+### 写代码前与交付门禁
+| Skill | 核心能力 | 典型场景 |
+| :--- | :--- | :--- |
+| [`design-grill`](./skills/design-grill/SKILL.md) | **第一性原理需求/方案拷问** | 写代码前逐枝拷问需求、核心不变量、边界与单向门风险，把返工消灭在动手前 |
+| [`repro-tdd`](./skills/repro-tdd/SKILL.md) | **最小复现与行为驱动测试** | 先通过公共接口构造最小红灯复现/行为测试，再最小实现转绿并重构 |
+| [`code-review`](./skills/code-review/SKILL.md) | **合并前双轴风险评审** | 合并前检查核心不变量、二/三阶副作用、爆炸半径与单向门风险 |
+
+### 诊断与深度修复
+| Skill | 核心能力 | 典型场景 |
+| :--- | :--- | :--- |
+| [`root-cause`](./skills/root-cause/SKILL.md) | **第一性原理根因分析** | 穿透表象与隐含假设，用可证伪因果链锁定最本质原因（只诊断不改代码） |
+| [`deep-fix`](./skills/deep-fix/SKILL.md) | **第一性原理深度修复** | 找根因 + 跨领域最优解对比 + 强制推演一/二/三阶影响（相邻模块、用户行为、复杂度、维护成本）后修复 |
+
+### 项目巡检、Issue 治理与演进复盘
+| Skill | 核心能力 | 典型场景 |
+| :--- | :--- | :--- |
+| [`issue-audit`](./skills/issue-audit/SKILL.md) | **第一性原理项目巡检与去重提单** | 全面审计核心不变量，强制全量搜索 Open/Closed Issue 去重，确认无同类后提交高质量 Issue |
+| [`issue-fix`](./skills/issue-fix/SKILL.md) | **近期 Issue 批量聚类与最优修复** | 分析最近 XX 天全部 Issue，聚类共同根因，结合跨领域方案与多阶推演系统性修复 |
+| [`code-audit`](./skills/code-audit/SKILL.md) | **代码库历史考古与认知成本审计** | 分析 Git 历史与关键 PR，区分有意设计/历史遗留/过期包袱；模拟“明天入职的高阶工程师”评估认知税并给简化方案 |
+| [`pr-retro`](./skills/pr-retro/SKILL.md) | **PR 瓶颈与返工复盘沉淀** | 分析最近 XX 天最慢 PR 与 Bug/返工/回滚共性根因，沉淀为项目规则、自动化门禁或 Skill |
 
 ## 安装与使用（全平台通用）
 
@@ -27,7 +44,7 @@ npx skills@latest add zhaikr/ez_skill
 按需只安装单个 Skill：
 
 ```bash
-npx skills@latest add zhaikr/ez_skill --skill first-principles-deep-fix
+npx skills@latest add zhaikr/ez_skill --skill deep-fix
 ```
 
 ### 2. Gemini CLI
@@ -43,7 +60,7 @@ claude plugin marketplace add zhaikr/ez_skill
 claude plugin install ez-skill@zhaikr
 ```
 
-或直接将 `skills/<skill-name>` 复制到项目的 `.claude/skills/` 或用户目录 `~/.claude/skills/`。
+或将 `skills/<skill-name>` 复制到项目的 `.claude/skills/` 或 `~/.claude/skills/`。
 
 ### 4. Codex（OpenAI）
 
@@ -51,57 +68,16 @@ claude plugin install ez-skill@zhaikr
 codex plugin marketplace add zhaikr/ez_skill
 ```
 
-每个 Skill 目录均附带标准 `agents/openai.yaml`，且 `SKILL.md` 仅使用 Codex 校验器允许的通用 Frontmatter 字段（`name`、`description`、`license`、`metadata`）。
+每个 Skill 目录均附带 `agents/openai.yaml`，且 `SKILL.md` 仅使用 Codex 允许的通用 Frontmatter 字段（`name`、`description`、`license`、`metadata`）。
 
 ### 5. ChatGPT / Claude Web / DeepSeek / HoneyS 等任意 Agent
 
-任何支持自定义指令（Custom Instructions）、System Prompt、Knowledge 或自定义 Skill 导入的平台，均可直接：
-1. 打开对应 `skills/<skill-name>/SKILL.md`；
-2. 将文件内容直接粘贴为该 Agent 的 Skill / System Prompt / Project Instruction；
-3. 在对话中提供上下文或直接调用即可。
+直接打开对应 `skills/<skill-name>/SKILL.md`，粘贴到 Custom Instructions、System Prompt、Project Knowledge 或自定义 Skill 即可。所有依赖 `git` / `gh` 的技能均内置了**无终端降级模式**，会自动给出本地导出命令供你贴回分析。
 
 ## 校验所有 Skill 格式
 
-本地运行零依赖校验脚本，确保每个 Skill 的 Frontmatter、目录名与 `agents/openai.yaml` 保持跨平台兼容：
-
 ```bash
 npm run validate
-```
-
-## 目录结构
-
-```text
-ez_skill/
-├── .claude-plugin/
-│   └── marketplace.json
-├── scripts/
-│   └── validate-skills.mjs
-├── skills/
-│   ├── ask-ez/
-│   │   ├── SKILL.md
-│   │   └── agents/openai.yaml
-│   ├── first-principles-root-cause/
-│   │   ├── SKILL.md
-│   │   └── agents/openai.yaml
-│   ├── first-principles-deep-fix/
-│   │   ├── SKILL.md
-│   │   └── agents/openai.yaml
-│   ├── codebase-archaeology-cognitive-audit/
-│   │   ├── SKILL.md
-│   │   └── agents/openai.yaml
-│   ├── pr-bottleneck-and-rework-retro/
-│   │   ├── SKILL.md
-│   │   └── agents/openai.yaml
-│   ├── first-principles-issue-audit/
-│   │   ├── SKILL.md
-│   │   └── agents/openai.yaml
-│   └── recent-issues-deep-fix/
-│       ├── SKILL.md
-│       └── agents/openai.yaml
-├── AGENTS.md
-├── LICENSE
-├── package.json
-└── README.md
 ```
 
 ## License

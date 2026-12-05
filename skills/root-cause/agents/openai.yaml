@@ -1,0 +1,4 @@
+interface:
+  display_name: "Root Cause"
+  short_description: "从第一性原理穿透表象，锁定问题最本质原因（只诊断不改代码）"
+  default_prompt: "使用 root-cause 技能，从第一性原理分析当前问题，剥离表象与隐含假设，找到最本质原因。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Issue Audit"
+  short_description: "第一性原理巡检项目并全量搜索已有 Issue 去重，发现新异常后提单"
+  default_prompt: "使用 issue-audit 技能，从第一性原理全面分析当前项目，全量搜索已有 Issue 去重，对确认无重复的实质异常提交 Issue。"

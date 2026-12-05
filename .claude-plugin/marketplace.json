@@ -6,17 +6,21 @@
   "plugins": [
     {
       "name": "ez-skill",
-      "description": "Universal first-principles engineering skills for root-cause analysis, multi-order deep fixes, codebase archaeology, PR/rework retrospectives, issue audits, and smart workflow routing.",
-      "version": "1.1.0",
+      "description": "Universal first-principles engineering skills for design grilling, repro-first TDD, code review, root-cause analysis, multi-order deep fixes, codebase archaeology, PR retrospectives, issue audits, handoffs, and smart routing.",
+      "version": "2.0.0",
       "source": "./",
       "skills": [
         "./skills/ask-ez",
-        "./skills/first-principles-root-cause",
-        "./skills/first-principles-deep-fix",
-        "./skills/codebase-archaeology-cognitive-audit",
-        "./skills/pr-bottleneck-and-rework-retro",
-        "./skills/first-principles-issue-audit",
-        "./skills/recent-issues-deep-fix"
+        "./skills/design-grill",
+        "./skills/repro-tdd",
+        "./skills/code-review",
+        "./skills/root-cause",
+        "./skills/deep-fix",
+        "./skills/issue-audit",
+        "./skills/issue-fix",
+        "./skills/code-audit",
+        "./skills/pr-retro",
+        "./skills/handoff"
       ]
     }
   ]
