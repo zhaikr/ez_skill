@@ -1,0 +1,4 @@
+interface:
+  display_name: "Recent Issues Deep Fix"
+  short_description: "第一性原理分析近期全部 Issue，推演多阶影响并跨领域寻找最优解修复"
+  default_prompt: "使用 recent-issues-deep-fix 技能，从第一性原理分析最近 30 天的全部 Issue，聚类根因、推演一/二/三阶影响并对比跨领域方案，实施最优修复。"

@@ -1,0 +1,22 @@
+{
+  "name": "zhaikr",
+  "owner": {
+    "name": "zhaikr"
+  },
+  "plugins": [
+    {
+      "name": "ez-skill",
+      "description": "Universal first-principles engineering skills for root-cause analysis, multi-order deep fixes, codebase archaeology, PR/rework retrospectives, and issue audits.",
+      "version": "1.0.0",
+      "source": "./",
+      "skills": [
+        "./skills/first-principles-root-cause",
+        "./skills/first-principles-deep-fix",
+        "./skills/codebase-archaeology-cognitive-audit",
+        "./skills/pr-bottleneck-and-rework-retro",
+        "./skills/first-principles-issue-audit",
+        "./skills/recent-issues-deep-fix"
+      ]
+    }
+  ]
+}

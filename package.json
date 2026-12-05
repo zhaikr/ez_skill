@@ -1,0 +1,11 @@
+{
+  "name": "ez-skill",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Universal cross-agent engineering skills built on first-principles discipline.",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate-skills.mjs"
+  },
+  "license": "MIT"
+}

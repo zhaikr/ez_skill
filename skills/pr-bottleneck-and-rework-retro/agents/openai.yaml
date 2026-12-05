@@ -1,0 +1,4 @@
+interface:
+  display_name: "PR Bottleneck & Rework Retro"
+  short_description: "分析近期最慢 PR 与返工/回滚共性根因，沉淀为规则、自动化或 Skill"
+  default_prompt: "使用 pr-bottleneck-and-rework-retro 技能，分析最近 30 天的最慢 PR 及 Bug/返工/回滚的共同根因，并将可预防问题沉淀为项目规则、自动化或 Skill。"
