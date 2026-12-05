@@ -8,6 +8,7 @@
 
 | Skill 名称 | 核心能力 | 典型触发场景 |
 | :--- | :--- | :--- |
+| [`ask-ez`](./skills/ask-ez/SKILL.md) | **智能路由与工作流导航** | 不确定该用哪个 Skill 或如何串联流程时，给出精准路由、边界区分与上下文切换建议（只推荐，不越权执行） |
 | [`first-principles-root-cause`](./skills/first-principles-root-cause/SKILL.md) | **第一性原理根因分析** | 穿透表象与隐含假设，用可证伪因果链锁定最本质原因 |
 | [`first-principles-deep-fix`](./skills/first-principles-deep-fix/SKILL.md) | **第一性原理深度修复** | 找根因 + 跨领域最优解对比 + 推演一/二/三阶影响（相邻模块、用户行为、复杂度、维护成本）后修复 |
 | [`codebase-archaeology-cognitive-audit`](./skills/codebase-archaeology-cognitive-audit/SKILL.md) | **代码库历史考古与认知成本审计** | 分析 Git 历史与关键 PR，区分有意设计/历史遗留/过期包袱；模拟“明天入职的高阶工程师”评估认知税并给简化方案 |
@@ -76,6 +77,9 @@ ez_skill/
 ├── scripts/
 │   └── validate-skills.mjs
 ├── skills/
+│   ├── ask-ez/
+│   │   ├── SKILL.md
+│   │   └── agents/openai.yaml
 │   ├── first-principles-root-cause/
 │   │   ├── SKILL.md
 │   │   └── agents/openai.yaml

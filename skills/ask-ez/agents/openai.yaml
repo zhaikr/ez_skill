@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ask EZ (Skill Router)"
+  short_description: "根据当前处境路由推荐 ez_skill 中最合适的 Skill 与工作流路径"
+  default_prompt: "使用 ask-ez 技能，根据我当前的研发处境，告诉我应该调用哪个 ez_skill 或组合工作流（只给路由建议，先不执行）。"
