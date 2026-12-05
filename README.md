@@ -4,7 +4,7 @@
 
 所有 Skill 采用**精简短命名**与**最小可移植契约**（仅使用通用 `SKILL.md` YAML Frontmatter 字段 + `agents/openai.yaml` 元数据），内置**无终端网页端降级模式**，开箱兼容 **ChatGPT / Codex、Claude / Claude Code、Gemini / Gemini CLI、DeepSeek、HoneyS、Cursor、Windsurf、OpenCode** 等主流 Agent 与对话模型。
 
-## 技能清单（11 个）
+## 技能清单（12 个）
 
 ### 路由与交接
 | Skill | 核心能力 | 典型场景 |
@@ -12,10 +12,11 @@
 | [`ask-ez`](./skills/ask-ez/SKILL.md) | **智能路由与工作流导航** | 不确定用哪个 Skill 或如何串联流程时，给出精准路由、边界区分与切换建议（只推荐，不越权执行） |
 | [`handoff`](./skills/handoff/SKILL.md) | **跨会话/跨模型无损交接** | 长会话或重型分析结束后，提纯为 100% 自包含的交接文档，无缝切换新会话或不同模型 |
 
-### 写代码前与交付门禁
+### 规划、开发与交付门禁
 | Skill | 核心能力 | 典型场景 |
 | :--- | :--- | :--- |
 | [`design-grill`](./skills/design-grill/SKILL.md) | **第一性原理需求/方案拷问** | 写代码前逐枝拷问需求、核心不变量、边界与单向门风险，把返工消灭在动手前 |
+| [`spec-build`](./skills/spec-build/SKILL.md) | **基于 Plan / Specs 切片式闭环开发** | 拿着 Plan、规格说明或开发任务列表正式开工，按垂直切片编码、验证并逐条验收 |
 | [`repro-tdd`](./skills/repro-tdd/SKILL.md) | **最小复现与行为驱动测试** | 先通过公共接口构造最小红灯复现/行为测试，再最小实现转绿并重构 |
 | [`code-review`](./skills/code-review/SKILL.md) | **合并前双轴风险评审** | 合并前检查核心不变量、二/三阶副作用、爆炸半径与单向门风险 |
 

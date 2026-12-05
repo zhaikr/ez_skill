@@ -6,12 +6,13 @@
   "plugins": [
     {
       "name": "ez-skill",
-      "description": "Universal first-principles engineering skills for design grilling, repro-first TDD, code review, root-cause analysis, multi-order deep fixes, codebase archaeology, PR retrospectives, issue audits, handoffs, and smart routing.",
-      "version": "2.0.0",
+      "description": "Universal first-principles engineering skills for design grilling, spec-driven building, repro-first TDD, code review, root-cause analysis, multi-order deep fixes, codebase archaeology, PR retrospectives, issue audits, handoffs, and smart routing.",
+      "version": "2.1.0",
       "source": "./",
       "skills": [
         "./skills/ask-ez",
         "./skills/design-grill",
+        "./skills/spec-build",
         "./skills/repro-tdd",
         "./skills/code-review",
         "./skills/root-cause",

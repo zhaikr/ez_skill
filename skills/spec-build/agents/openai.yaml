@@ -1,0 +1,4 @@
+interface:
+  display_name: "Spec Build"
+  short_description: "根据 Plan、Specs 或开发列表按垂直切片闭环开发并逐项验收"
+  default_prompt: "使用 spec-build 技能，先核验我提供的 Plan/Specs 与当前代码库的契合度，拆分为可独立验证的垂直切片，按片闭环开发并验证通过。"
